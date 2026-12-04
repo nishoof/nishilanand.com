@@ -12,7 +12,7 @@ export default function SearchEngine() {
         <p>{projDetails.descriptionLong}</p>
         <p>
           Currently a work in progress. Planning on adding more polish and maybe
-          deploying it in September.
+          deploying it in January.
         </p>
         <p>
           <ExternalLink href={projDetails.githubLink}>
