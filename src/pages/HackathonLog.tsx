@@ -12,6 +12,13 @@ interface Hackathon {
 
 const hackathons: Hackathon[] = [
   {
+    date: "Nov 2, 2026",
+    location: "Terra, SF",
+    name: "Fireworks Deploy Buildathon",
+    projectName: "Tally",
+    projectLink: "https://github.com/peteteaa/invoicetir",
+  },
+  {
     date: "Nov 7-9, 2025",
     location: "USF",
     name: "DEPLOY/25",
