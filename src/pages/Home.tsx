@@ -26,7 +26,7 @@ export default function Home() {
           Nishil Anand
         </h1>
         <div style={{ margin: "1.5em 0" }}>
-          <p>Software Engineering Intern at Capital One</p>
+          <p>Software Engineering Intern at Capital One (Summer 2026)</p>
           <p>Computer Science at the University of San Francisco</p>
           <p>Backend Development</p>
         </div>
